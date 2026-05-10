@@ -1,6 +1,11 @@
 # cdn-detect
 
-Identify the CDN, WAF, or bot-management vendor in front of a domain — vendor-neutral, no API keys, no cloud account.
+[![tests](https://github.com/DDactic/cdn-detect/actions/workflows/test.yml/badge.svg)](https://github.com/DDactic/cdn-detect/actions/workflows/test.yml)
+[![PyPI](https://img.shields.io/pypi/v/cdn-detect.svg)](https://pypi.org/project/cdn-detect/)
+[![Python](https://img.shields.io/pypi/pyversions/cdn-detect.svg)](https://pypi.org/project/cdn-detect/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+Identify the CDN, WAF, or bot-management vendor in front of a domain. Vendor-neutral, no API keys, no cloud account.
 
 ```
 $ cdn-detect cloudflare.com github.com

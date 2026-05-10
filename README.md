@@ -83,7 +83,7 @@ A single signal misses a lot:
 
 ## Contributing signatures
 
-The signature data lives in [`src/cdn_detect/signatures.py`](src/cdn_detect/signatures.py). PRs adding new providers or expanding IP ranges are very welcome — please include a one-line citation (vendor doc, public IP feed URL, or observable example) in the PR description.
+The signature data lives in [`src/cdn_detect/signatures.py`](src/cdn_detect/signatures.py). PRs adding new providers or expanding IP ranges are very welcome, please include a one-line citation (vendor doc, public IP feed URL, or observable example) in the PR description.
 
 ## License
 

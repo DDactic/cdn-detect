@@ -158,7 +158,7 @@ def detect(
     *,
     probe_http: bool = True,
     timeout: float = 5.0,
-    user_agent: str = "cdn-detect/0.1 (+https://github.com/ddactic/cdn-detect)",
+    user_agent: str = "cdn-detect/0.1 (+https://github.com/DDactic/cdn-detect)",
     resolver: dns.resolver.Resolver | None = None,
 ) -> DetectionResult:
     """Detect CDN/WAF/bot-management protection in front of a domain.

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdn-detect"
+version = "0.1.0"
+description = "Identify the CDN, WAF, or bot-management vendor in front of a domain."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "DDactic", email = "contact@ddactic.net" }]
+keywords = ["cdn", "waf", "security", "fingerprinting", "cloudflare", "akamai", "fastly"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Security",
+    "Topic :: Internet :: WWW/HTTP",
+]
+dependencies = [
+    "dnspython>=2.4",
+    "requests>=2.31",
+]
+
+[project.urls]
+Homepage = "https://github.com/ddactic/cdn-detect"
+Issues = "https://github.com/ddactic/cdn-detect/issues"
+
+[project.scripts]
+cdn-detect = "cdn_detect.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

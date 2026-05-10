@@ -1,0 +1,13 @@
+{
+  "domain": "github.com",
+  "ip": "20.217.135.5",
+  "cname_chain": [],
+  "asn": "AS8075",
+  "asn_org": "MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",
+  "cdn_provider": null,
+  "bot_management": null,
+  "tunnel_provider": null,
+  "tunnel_type": null,
+  "detection_methods": [],
+  "is_cdn": false
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "www.fastly.com",
+  "ip": "146.75.53.57",
+  "cname_chain": [
+    "prod.www-fastly-com.map.fastly.net"
+  ],
+  "asn": null,
+  "asn_org": null,
+  "cdn_provider": "Fastly",
+  "bot_management": null,
+  "tunnel_provider": null,
+  "tunnel_type": null,
+  "detection_methods": [
+    "cname",
+    "http_header"
+  ],
+  "is_cdn": true
+}

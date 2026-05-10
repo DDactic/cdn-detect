@@ -1,0 +1,16 @@
+{
+  "domain": "cloudflare.com",
+  "ip": "104.16.133.229",
+  "cname_chain": [],
+  "asn": null,
+  "asn_org": null,
+  "cdn_provider": "Cloudflare",
+  "bot_management": "Cloudflare Bot Management",
+  "tunnel_provider": null,
+  "tunnel_type": null,
+  "detection_methods": [
+    "ip_prefix",
+    "http_header"
+  ],
+  "is_cdn": true
+}
